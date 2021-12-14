@@ -78,5 +78,70 @@ An info message appears.
 ## Pass
 Yes
 
+## Test Case #8
+Test Update.
+## Description
+From the Update dialog with valid data, modify any info. Click Update. Click Save.
+## Expected output
+The corresponding entry in the json file has been modified with the new data. If the image has been modified the corresponding image file must have been overwritten or deleted.
+## Actual output
+The corresponding entry in the json file has been modified with the new data. If the image has been modified the corresponding image file must have been overwritten or deleted.
+## Pass
+Yes
+
+## Test Case #9
+Test Delete.
+## Description
+Open the delete dialog. Select an Obra from the ComboBox. 
+## Expected output
+A ComboBox<Obra> shows all the obras. 
+A## ctual output
+A ComboBox<Obra> shows all the obras. 
+## Pass
+Yes
+
+## Test Case #10
+Test Delete button.
+## Description
+With a selected Obra, press Delete. Press Save.
+## Expected output
+When delete is pressed the Delete dialog closes and returns to the main view. The JList in the main view updates and the deleted obra is not shown. The Obra is not present in the obras.json. If the obra has an associated profile image, the .jpg file is deleted.
+## Actual output
+When delete is pressed the Delete dialog closes and returns to the main view. The JList in the main view updates and the deleted obra is not shown. The Obra is not present in the obras.json. If the obra has an associated profile image, the .jpg file is deleted.
+## Pass
+Yes
+
+## Test Case #11
+Update a work of art and leave it without an image
+## Description
+In the update dialog, update an Image, update it removing the image.
+## Expected output
+When the update is pressed the Update Dialog should send an error that the image does not exist or it should put a default image.
+## Actual output
+The project saves the artwork without an image.
+## Pass
+NO
+
+## Test Case #12
+Update an artwork without image.
+## Description
+In the update dialog, the program returns the fields and gives you a default image in the image field.
+## Expected output
+When you open an artwork without Image, returns a default Image in the image field.
+## Actual output
+When you open it, it gives you an error and returns blank fields.
+## Pass
+NO
+
+# Naming
+The developer chooses clear names for variables, classes, methods, etc.
+Naming conventions of visual components.
+
+8
+
+# Don’t Repeat Yourself (DRY)
+Búsqueda de patrones de código repetido que se puedan simplificar en un método.
+
+8
 
 
